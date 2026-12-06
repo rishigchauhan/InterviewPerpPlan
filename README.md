@@ -16,7 +16,7 @@ Each question has a difficulty level, a short answer you can say in an interview
 
 - Search box: type "DI", "async" or "JOIN" and see matching questions
 - Filter by topic and difficulty
-- Works offline once loaded, no sign-up, no ads
+- Free, no sign-up
 - Single `index.html`, so it's easy to fork and add your own questions
 
 ## Run it locally
